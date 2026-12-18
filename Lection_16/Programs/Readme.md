@@ -1,1 +1,0 @@
-All files of kernel
